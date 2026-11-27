@@ -10,7 +10,8 @@ Mantén los enlaces existentes a fichas y secciones al actualizar el catálogo.
 
 Arte de portada
 El paisaje de assets/arrakis-al-amanecer.webp y su encuadre móvil se generaron con ImageGen
-para Crónicas de Arrakis. Ilustran una escena interpretativa del universo de Dune.
+para Crónicas de Arrakis. Shai-Hulud y el archivo imperial también son ilustraciones
+interpretativas generadas para el portal.
 Los demás recursos conservan el arte del portal y el estandarte fremen tiene una versión WebP.
 
 Tipografías
