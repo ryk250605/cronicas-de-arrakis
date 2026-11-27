@@ -1,0 +1,132 @@
+.home .quick-explore { margin-top: -1rem; }
+.home .quick-explore .quick-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  border: 0;
+  background: none;
+}
+.home .quick-explore .quick-scene {
+  position: relative;
+  isolation: isolate;
+  align-items: flex-start;
+  justify-content: flex-end;
+  min-height: clamp(10rem, 17vw, 15rem);
+  overflow: hidden;
+  border: 1px solid #a67d514f;
+  padding: clamp(.8rem, 2vw, 1.5rem);
+  text-align: left;
+  letter-spacing: normal;
+  background: #1c1814;
+}
+.quick-scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg, #110e0bf7 0%, #110e0bd9 30%, #110e0b20 85%),
+              var(--scene) center var(--scene-position, 50%)/cover;
+  transition: transform .4s ease, filter .3s ease;
+}
+.scene-characters { --scene: url("../retratos/paul-atreides.jpg"); --scene-position: 30%; }
+.scene-worlds { --scene: url("../planeta_caladan_limpio.webp"); }
+.scene-houses { --scene: url("../planeta_kaitain_limpio.webp"); }
+.scene-books { --scene: url("archivo-imperial.webp"); }
+.scene-screen { --scene: url("arrakis-al-amanecer.webp"); --scene-position: 38%; }
+.scene-challenge { --scene: url("shai-hulud.webp"); --scene-position: 44%; }
+.home .quick-scene strong {
+  font: 600 clamp(1.45rem, 2.8vw, 2.5rem)/.95 var(--display);
+  color: var(--ivory);
+}
+.home .quick-scene small {
+  font-size: clamp(.72rem, 1.2vw, .85rem);
+  line-height: 1.4;
+  color: #ece0d1;
+  max-width: 90%;
+}
+.home .quick-scene span {
+  position: absolute;
+  right: .7rem;
+  top: .7rem;
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 1px solid #e3af686b;
+  background: #17120dd9;
+  font-size: .95rem;
+}
+.home .quick-scene:hover, .home .quick-scene:focus-visible { border-color: var(--sand); }
+.quick-scene:hover::before, .quick-scene:focus-visible::before { transform: scale(1.05); filter: brightness(1.15); }
+.reading-page { margin: 0; color: var(--ivory); background: #13110f; line-height: 1.65; }
+.reading-wrap { width: min(66rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.reading-page a { color: var(--sand); text-underline-offset: .2em; }
+.reading-page a:hover { color: var(--ivory); }
+.reading-header {
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: .75rem max(1rem, calc((100% - 76rem) / 2));
+  gap: .65rem 1.5rem;
+  background: #100e0c;
+}
+.reading-header nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; align-items: center; }
+.reading-header nav a { display: block; padding-block: .45rem; font-size: .82rem; }
+.reading-header a:not([aria-current]) { text-decoration: none; }
+.reading-header .reading-brand { display: inline-flex; align-items: center; gap: .65rem; font: 600 1.5rem var(--display); color: var(--ivory); }
+.reading-hero {
+  display: grid;
+  align-items: end;
+  min-height: clamp(16rem, 33vw, 29rem);
+  box-sizing: border-box;
+  padding-block: 2.25rem 3rem;
+  background: linear-gradient(90deg, #13110fed, #13110f6e 75%), linear-gradient(0deg,#13110f,transparent 75%), var(--cover) center 54% / cover;
+  border-bottom: 1px solid var(--rule);
+}
+.reading-books { --cover: url("archivo-imperial.webp"); }
+.reading-screen { --cover: url("arrakis-al-amanecer.webp"); }
+.reading-time { --cover: url("../planeta_ix_limpio.webp"); }
+.reading-hero h1 { font: 600 clamp(3rem, 9vw, 7rem)/.85 var(--display); margin: 1rem 0; }
+.reading-hero p { max-width: 35rem; margin: 0; color: #ede2d1; }
+.reading-back { font-size: .85rem; }
+.reading-body { padding-block: 2.5rem 5rem; }
+.reading-intro { max-width: 66ch; }
+.reading-body h2 { font: 600 clamp(2rem, 5vw, 3.35rem)/1 var(--display); }
+.reading-body h3 { font: 600 clamp(1.7rem, 4vw, 2.4rem)/1.05 var(--display); margin: .45rem 0; }
+.reading-toc { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1.5rem 2.5rem; }
+.reading-toc a { padding: .5rem .75rem; border: 1px solid var(--rule); background: #1b1714; text-decoration: none; }
+.reading-toc a:hover { border-color: var(--sand); }
+.reading-entries { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.reading-entry { border: 1px solid var(--rule); padding: clamp(1rem, 3vw, 2rem); background: linear-gradient(140deg,#201a16,#191613); }
+.reading-entry:target { border-color: var(--sand); }
+.reading-entry .reading-meta { margin: 0; font-size: .76rem; color: var(--sand); }
+.reading-entry p { max-width: 65ch; }
+.reading-entry .reading-link { margin-bottom: 0; }
+.reading-sources { border-top: 1px solid var(--rule); margin-top: 3rem; }
+.reading-sources h2 { font-size: 1.8rem; }
+.reading-time .reading-entries { grid-template-columns: 1fr; border-left: 1px solid #81bed364; padding-left: 1rem; }
+.reading-time .reading-entry { position: relative; }
+.reading-time .reading-entry::before {
+  content: "";
+  position: absolute;
+  top: 1.6rem;
+  left: -1.35rem;
+  width: .58rem;
+  height: .58rem;
+  border-radius: 50%;
+  background: var(--mineral);
+}
+.reading-spoiler { border: 1px solid #81bed34d; background: #151a1b; padding: .6rem .85rem; }
+.reading-spoiler summary { color: var(--mineral); cursor: pointer; padding-block: .25rem; }
+.reading-spoiler p { margin-bottom: .3rem; }
+@media (max-width: 700px) {
+  .home .quick-explore .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home .quick-explore .quick-scene { min-height: 10.5rem; }
+  .reading-entries { grid-template-columns: 1fr; }
+  .reading-wrap { width: calc(100% - 2rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quick-scene::before { transition: none; }
+  .quick-scene:hover::before, .quick-scene:focus-visible::before { transform: none; }
+}
