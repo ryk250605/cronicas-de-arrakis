@@ -1,59 +1,149 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0b0c"><meta name="description" content="Portal independiente de Dune en español. Explora Arrakis, los personajes, planetas y grandes casas del universo de Frank Herbert."><title>Crónicas de Arrakis | Portal de fans de Dune</title>
-<style>
-:root{--bg:#09090a;--surface:#141210;--gold:#e6b477;--light:#f5e9d7;--muted:#b5aaa0;--line:#423126}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--light);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.container{width:min(1180px,calc(100% - 40px));margin:auto}.topbar{background:#0a0909f5;position:sticky;top:0;z-index:10;border-bottom:1px solid #34271f}.topinner{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}.mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:30px}.brandtext strong{display:block;letter-spacing:.13em;font:600 17px Georgia,serif;color:var(--gold)}.brandtext small{font-size:9px;letter-spacing:.28em;color:var(--muted)}.nav{display:flex;gap:20px;align-items:center}.nav a{font-size:13px;color:#e7d6c3}.nav a:hover{color:var(--gold)}.menu{display:none;background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--gold);padding:9px 13px}.hero{position:relative;min-height:530px;overflow:hidden;background:radial-gradient(ellipse at 75% 36%,#c77b3f 0%,#7d4428 24%,#241a18 57%,#0b0a0a 90%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08090bde 0%,#08090b70 52%,transparent 100%);pointer-events:none}.landscape{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}.hero-inner{position:relative;z-index:1;min-height:530px;display:flex;align-items:center;padding:70px 0}.hero-copy{max-width:650px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.32em;text-transform:uppercase}.hero h1{font:400 clamp(40px,6.6vw,82px)/1.02 Georgia,serif;letter-spacing:.08em;margin:18px 0;color:#f4c994;text-shadow:0 3px 25px #0009}.hero h1 span{display:block;font-size:.38em;letter-spacing:.27em;color:#f6e6ce;margin-bottom:12px}.tagline{letter-spacing:.18em;font-size:clamp(13px,2vw,20px);text-transform:uppercase}.intro{max-width:540px;color:#f1dfd0}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:6px;border:1px solid var(--gold);background:transparent;color:var(--light);font-weight:700;font-size:12px;letter-spacing:.07em;text-transform:uppercase}.btn.primary{background:var(--gold);color:#1a120d}.btn:hover{filter:brightness(1.12)}.quick{background:#0d0c0c;border-bottom:1px solid #33281f;padding:18px 0}.quick-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}.quick a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;text-align:center;padding:13px 4px;border:1px solid #382b22;border-radius:8px;color:#f1e4d5;font-size:11px;letter-spacing:.09em}.quick a span{font-size:25px;color:var(--gold)}.quick a:hover,.tile:hover{border-color:var(--gold);background:#1c1713}section.content{padding:60px 0}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:23px}.section-head h2{font:400 clamp(25px,3vw,36px) Georgia,serif;letter-spacing:.14em;margin:0}.section-head a{color:var(--gold);font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.tile{border:1px solid #3b3027;border-radius:9px;overflow:hidden;background:linear-gradient(#201912,#0e0d0c);transition:.2s}.art{height:175px;position:relative;overflow:hidden;background:radial-gradient(circle at 72% 27%,#e2ad70 0 9%,transparent 10%),linear-gradient(155deg,#402b25,#ac6235 48%,#271b19)}.art:before{content:"";position:absolute;bottom:-20px;left:-5%;width:115%;height:90px;background:#251b18;clip-path:polygon(0 75%,14% 35%,31% 65%,50% 10%,69% 60%,82% 22%,100% 70%,100% 100%,0 100%)}.art.worm{background:radial-gradient(ellipse at 52% 68%,#21120f 0 15%,#a66843 16%,#5e3324 25%,transparent 26%),linear-gradient(140deg,#e6a76b,#653b29)}.art.books{background:repeating-linear-gradient(90deg,#39231a 0 20px,#b37c4a 21px 23px,#251912 24px 43px);opacity:.85}.art.planet{background:radial-gradient(circle at 65% 50%,#b77b52 0 24%,#352722 25%,transparent 26%),linear-gradient(120deg,#090f1b,#282d35)}.art.houses{background:linear-gradient(125deg,#291710,#63412d,#100e0e)}.art.houses:after{content:"✦";position:absolute;left:42%;top:10%;font-size:100px;color:#d6a16b}.tile-body{padding:19px}.kicker{color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.tile h3{font:400 23px/1.2 Georgia,serif;margin:8px 0}.tile p{color:var(--muted);font-size:14px;margin:0}.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.explore{padding:25px;background:#13100f;border:1px solid #392d24;border-radius:9px;min-height:160px}.explore .symbol{color:var(--gold);font-size:30px}.explore h3{margin:13px 0 6px;font:400 23px Georgia,serif}.explore p{color:var(--muted);margin:0;font-size:14px}.interactive{background:linear-gradient(115deg,#24170f,#0e0c0b);border-top:1px solid #45301e;border-bottom:1px solid #45301e}.quiz{max-width:700px;margin:auto;text-align:center}.quiz p{color:var(--muted)}.quiz button{margin:5px}.answer{display:block;width:100%;margin:8px 0!important;text-align:left!important}.answer.selected{background:var(--gold);color:#16110d}.status{color:var(--gold)!important}.footer{padding:36px 0;color:var(--muted);font-size:12px;text-align:center}.footer strong{color:var(--gold)}@media(max-width:900px){.nav{gap:10px}.nav a{font-size:11px}.quick-grid{grid-template-columns:repeat(3,1fr)}.hero,.hero-inner{min-height:480px}}@media(max-width:700px){.container{width:min(100% - 28px,1180px)}.topinner{min-height:65px}.brandtext strong{font-size:13px}.brandtext small{font-size:8px}.mark{width:36px;height:36px;font-size:24px}.menu{display:block}.nav{display:none;position:absolute;top:65px;left:0;right:0;padding:15px 20px 22px;background:#0e0c0b;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:11px;font-size:15px}.hero,.hero-inner{min-height:530px}.hero-inner{padding:55px 0}.hero:after{background:linear-gradient(90deg,#09090ae8,#09090a9a 85%)}.hero h1{font-size:clamp(39px,10vw,63px)}.tagline{font-size:12px}.intro{font-size:14px}.quick-grid{grid-template-columns:repeat(3,1fr)}.cards,.grid6{grid-template-columns:1fr}.art{height:190px}.section-head{align-items:start;flex-direction:column}section.content{padding:42px 0}.quick a{font-size:10px}}@media(min-width:701px) and (max-width:1000px){.cards,.grid6{grid-template-columns:repeat(2,1fr)}}
-
-.art{background:#3b271d url("personaje.jpg") center/cover no-repeat}
-.art.worm{background:#3b271d url("gusano.jpg") center/cover no-repeat}
-.art.books{background:#3b271d url("libros.jpg") center/cover no-repeat;opacity:1}
-.art:before{display:none}
-</style>
-<link rel="stylesheet" href="assets/portal.css">
-<link rel="stylesheet" href="assets/edicion.css">
-<link rel="stylesheet" href="assets/lecturas.css">
-<link rel="stylesheet" href="assets/encuadres.css">
-</head><body class="home">
-<a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="topbar"><div class="container topinner"><a class="brand" href="#inicio"><div class="mark"><img src="logo.svg" alt="Emblema Crónicas de Arrakis" width="42" height="42"></div><div class="brandtext"><strong>CRÓNICAS DE ARRAKIS</strong><small>PORTAL INDEPENDIENTE DE FANS</small></div></a><button class="menu" id="menu" aria-controls="nav" aria-expanded="false">☰ Menú</button><nav class="nav" id="nav" aria-label="Explorar el portal"><a href="#inicio">Inicio</a><a href="#universo">Universo</a><a href="personajes.html">Personajes</a><a href="casas.html">Casas</a><a href="planetas.html">Planetas</a><a href="#libros">Libros</a><a href="#peliculas">Películas</a><a href="#noticias">Archivo</a><a href="#interactivo">Interactivo</a><a href="buscar.html">Buscar</a></nav></div></header>
-<main id="contenido" tabindex="-1"><section class="hero" id="inicio"><picture class="hero-media">
-  <source media="(max-width: 700px)" srcset="assets/arrakis-al-amanecer-movil.webp" width="610" height="850">
-  <img src="assets/arrakis-al-amanecer.webp" width="1536" height="1024" alt="" fetchpriority="high">
-</picture><div class="container hero-inner"><div class="hero-copy"><div class="eyebrow">El universo de Frank Herbert</div><h1><span>CRÓNICAS DE</span>ARRAKIS</h1><p class="intro">Un archivo en español para explorar Dune. Sus mundos, sus grandes casas y las historias que los conectan.</p><div class="actions"><a class="btn primary" href="#universo">Explorar el universo <span aria-hidden="true">→</span></a><a class="btn" href="#noticias">Ver el archivo</a></div></div><a class="hero-location" href="planeta.html?id=arrakis"><span>Atlas imperial</span>Arrakis, el planeta desierto <span aria-hidden="true">→</span></a></div></section>
-<nav class="quick quick-explore" aria-label="Accesos rápidos">
-  <div class="container quick-grid">
-    <a class="quick-scene scene-characters" href="personajes.html"><strong>Personajes</strong><small>Paul, Chani y las figuras del Imperio.</small><span aria-hidden="true">→</span></a>
-    <a class="quick-scene scene-worlds" href="planetas.html"><strong>Planetas</strong><small>De las dunas de Arrakis al océano de Caladan.</small><span aria-hidden="true">→</span></a>
-    <a class="quick-scene scene-houses" href="casas.html"><strong>Grandes casas</strong><small>Atreides, Harkonnen y los linajes que rivalizan por el poder.</small><span aria-hidden="true">→</span></a>
-    <a class="quick-scene scene-books" href="libros.html"><strong>Libros</strong><small>Las seis novelas originales, en orden.</small><span aria-hidden="true">→</span></a>
-    <a class="quick-scene scene-screen" href="adaptaciones.html"><strong>Películas y series</strong><small>Elige tu ruta para ver las adaptaciones.</small><span aria-hidden="true">→</span></a>
-    <a class="quick-scene scene-challenge" href="#interactivo"><strong>El desafío</strong><small>Pon a prueba lo que sabes de Dune.</small><span aria-hidden="true">→</span></a>
-  </div>
-</nav>
-<section class="content" id="noticias"><div class="container"><div class="section-head"><h2>El archivo imperial</h2><a href="#universo">Explorar todo →</a></div><div class="cards editorial-grid"><article class="tile editorial-lead"><div class="art" aria-hidden="true"></div><div class="tile-body"><div class="kicker">Planetas</div><h3><a href="planeta.html?id=arrakis">Arrakis, el planeta desierto →</a></h3><p>La especia, los sietch y el ecosistema que cambió el destino del Imperio.</p></div></article><article class="tile"><div class="art worm" aria-hidden="true"></div><div class="tile-body"><div class="kicker">Criaturas</div><h3>Los gusanos de arena</h3><p>Una introducción a Shai-Hulud y su importancia para los Fremen.</p></div></article><article class="tile"><div class="art books" aria-hidden="true"></div><div class="tile-body"><div class="kicker">Lecturas</div><h3>Por dónde empezar a leer Dune</h3><p>Descubre la saga original de Frank Herbert y su orden de publicación.</p></div></article></div><p style="color:var(--muted);font-size:12px;margin-top:14px">Contenido editorial de ejemplo. Las noticias reales se incorporarán después de verificar sus fuentes.</p></div></section>
-<section class="content atlas-feature" aria-labelledby="atlas-title">
-  <div class="container">
-    <div class="section-head">
-      <h2 id="atlas-title">Atlas imperial</h2>
-      <a href="planetas.html">Ver todos los planetas →</a>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171411">
+  <meta name="description" content="Archivo independiente de Dune en español. Explora Arrakis, los personajes, planetas y grandes casas del universo de Frank Herbert.">
+  <title>Crónicas de Arrakis | Portal de fans de Dune</title>
+  <link rel="stylesheet" href="assets/portal.css">
+  <link rel="stylesheet" href="assets/experiencia.css">
+  <script src="assets/inicio.js" defer></script>
+  <script src="assets/atlas-portada.js" defer></script>
+</head>
+<body class="expedition">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="edition-header">
+    <div class="edition-wrap edition-bar">
+      <a class="edition-wordmark" href="#inicio">Crónicas de Arrakis</a>
+      <button class="edition-menu" id="menu" type="button" aria-controls="nav" aria-expanded="false">Menú</button>
+      <nav class="edition-nav" id="nav" aria-label="Explorar el portal">
+        <a href="#noticias">Archivo</a>
+        <a href="#atlas">Atlas</a>
+        <a href="#universo">Universo</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="buscar.html">Buscar</a>
+      </nav>
     </div>
-    <div class="atlas-stage" data-world="caladan">
-      <img id="atlas-image" src="planeta_caladan_limpio.webp" alt="" loading="lazy" decoding="async">
-      <div class="atlas-caption">
-        <h3 id="atlas-world">Caladan</h3>
-        <p id="atlas-description">El mundo oceánico vinculado a la Casa Atreides.</p>
-        <a class="btn" id="atlas-link" href="planeta.html?id=caladan">Abrir ficha <span aria-hidden="true">→</span></a>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="observatory" id="inicio" aria-labelledby="home-title">
+      <picture class="observatory-media">
+        <source media="(max-width: 700px)" srcset="assets/experiencia/eclipse-vertical.webp" width="760" height="1140">
+        <img src="assets/experiencia/eclipse.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      </picture>
+      <div class="edition-wrap observatory-inner">
+        <div class="observatory-text">
+          <h1 id="home-title"><span>Crónicas de</span> Arrakis</h1>
+          <p>Archivo independiente del universo de <i>Dune</i>. Sus mundos, sus grandes casas y las historias que los conectan.</p>
+          <div class="observatory-actions">
+            <a class="expedition-button" href="#noticias">Explorar el archivo <span aria-hidden="true">→</span></a>
+            <a class="edition-text-link" href="#universo">Ver el universo</a>
+          </div>
+        </div>
       </div>
+    </section>
+    <div class="edition-wrap plate-credit">
+      <a href="planeta.html?id=arrakis">Arrakis, el planeta desierto <span aria-hidden="true">→</span></a>
     </div>
-    <div class="atlas-selector" id="atlas-selector" role="group" aria-label="Planetas destacados" hidden>
-      <button type="button" data-world="arrakis" aria-pressed="false">Arrakis</button>
-      <button type="button" data-world="caladan" aria-pressed="true">Caladan</button>
-      <button type="button" data-world="giedi-prime" aria-pressed="false">Giedi Prime</button>
-      <button type="button" data-world="kaitain" aria-pressed="false">Kaitain</button>
+
+    <section class="edition-wrap archive-spread" id="noticias" aria-labelledby="archive-title">
+      <article class="basalt-plate">
+        <div class="basalt-window">
+          <img src="assets/experiencia/paso-de-basalto.webp" width="1200" height="800" alt="" fetchpriority="low" decoding="async">
+        </div>
+        <div class="basalt-text">
+          <h2 id="archive-title">El archivo imperial</h2>
+          <h3><a href="planeta.html?id=arrakis">Arrakis, el planeta desierto</a></h3>
+          <p>La especia, los sietch y el ecosistema que cambió el destino del Imperio.</p>
+        </div>
+      </article>
+      <nav class="field-index" aria-label="Índice del archivo">
+        <h2>Índice del archivo</h2>
+        <ul>
+          <li><a href="personajes.html">Personajes <span aria-hidden="true">→</span></a></li>
+          <li><a href="planetas.html">Planetas <span aria-hidden="true">→</span></a></li>
+          <li><a href="casas.html">Grandes casas <span aria-hidden="true">→</span></a></li>
+          <li><a href="libros.html">Libros <span aria-hidden="true">→</span></a></li>
+          <li><a href="adaptaciones.html">Películas y series <span aria-hidden="true">→</span></a></li>
+          <li><a href="cronologia.html">Cronología <span aria-hidden="true">→</span></a></li>
+          <li><a href="#interactivo">El desafío <span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="edition-wrap field-notes" aria-label="Lecturas destacadas">
+      <article class="field-note">
+        <img src="assets/shai-hulud.webp" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div>
+          <h2>Los gusanos de arena</h2>
+          <p>Una introducción a Shai-Hulud y su importancia para los Fremen.</p>
+          <a href="fremen.html">Conocer a los Fremen <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="field-note">
+        <img src="assets/archivo-imperial.webp" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div>
+          <h2>Por dónde empezar a leer <i>Dune</i></h2>
+          <p>Descubre la saga original de Frank Herbert y su orden de publicación.</p>
+          <a href="libros.html">Ver guía de lectura <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <p class="editorial-note">Las noticias se incorporarán después de verificar sus fuentes.</p>
+    </section>
+
+    <section class="atlas-episode" id="atlas" aria-labelledby="atlas-title">
+      <div class="edition-wrap atlas-heading">
+        <h2 id="atlas-title">Atlas imperial</h2>
+        <a class="edition-text-link" href="planetas.html">Ver todos los planetas <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="atlas-stage" data-world="caladan">
+        <img id="atlas-image" src="planeta_caladan_limpio.webp" width="830" height="229" alt="" loading="lazy" decoding="async">
+        <div class="atlas-caption">
+          <h3 id="atlas-world">Caladan</h3>
+          <p id="atlas-description">El mundo oceánico vinculado a la Casa Atreides.</p>
+          <a class="edition-text-link" id="atlas-link" href="planeta.html?id=caladan">Abrir ficha <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="edition-wrap atlas-selector" id="atlas-selector" role="group" aria-label="Planetas destacados" hidden>
+        <button type="button" data-world="arrakis" aria-pressed="false">Arrakis</button>
+        <button type="button" data-world="caladan" aria-pressed="true">Caladan</button>
+        <button type="button" data-world="giedi-prime" aria-pressed="false">Giedi Prime</button>
+        <button type="button" data-world="kaitain" aria-pressed="false">Kaitain</button>
+      </div>
+      <p id="atlas-status" class="expedition-sr" role="status"></p>
+    </section>
+
+    <section class="edition-wrap universe-spread" id="universo" aria-labelledby="universe-title">
+      <div>
+        <h2 id="universe-title">Explora el universo</h2>
+        <img class="universe-image" src="assets/arrakis-al-amanecer.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="universe-list">
+        <a id="personajes" href="personajes.html"><h3>Personajes</h3><p>Explora las fichas de Paul Atreides, Chani, Jessica y otras figuras del universo Dune.</p></a>
+        <a href="planetas.html"><h3>Planetas</h3><p>Explora Arrakis, Caladan, Giedi Prime, Kaitain y otros mundos del Imperio.</p></a>
+        <a id="casas" href="casas.html"><h3>Grandes casas</h3><p>Atreides, Harkonnen, Corrino y las intrigas del Imperio.</p></a>
+        <a id="libros" href="libros.html"><h3>Libros</h3><p>Las seis novelas de Frank Herbert en orden de publicación y qué esperar de cada una.</p></a>
+        <a id="peliculas" href="adaptaciones.html"><h3>Películas y series</h3><p>Dos rutas de visionado y una guía para distinguir las versiones.</p></a>
+        <a id="cronologia" href="cronologia.html"><h3>Cronología</h3><p>Cinco eras de la saga, con los giros de la historia detrás de avisos de spoilers.</p></a>
+      </div>
+    </section>
+
+    <section class="expedition-challenge" id="interactivo" aria-labelledby="challenge-title">
+      <div class="edition-wrap quiz">
+        <h2 id="challenge-title">El desafío de Arrakis</h2>
+        <p>¿Cuánto sabes del universo de Dune? Responde a tres preguntas.</p>
+        <div id="quiz-area"><button class="expedition-button" id="start" type="button">Comenzar cuestionario</button></div>
+        <noscript>Activa JavaScript para responder al cuestionario.</noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="edition-footer">
+    <div class="edition-wrap">
+      <a class="edition-wordmark" href="#inicio">Crónicas de Arrakis</a>
+      <p>Proyecto independiente de aficionados. No afiliado a los titulares de los derechos de Dune. Arte original de demostración.</p>
+      <a class="edition-text-link" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
     </div>
-    <p id="atlas-status" class="sr-only" role="status"></p>
-  </div>
-</section>
-<section class="content" id="universo"><div class="container"><div class="section-head"><h2>Explora el universo</h2></div><div class="grid6"><a class="explore" id="personajes" href="personajes.html"><div class="symbol" aria-hidden="true">♙</div><h3>Personajes →</h3><p>Explora las fichas de Paul Atreides, Chani, Jessica y otras figuras del universo Dune.</p></a><a class="explore" href="planetas.html"><div class="symbol" aria-hidden="true">◉</div><h3>Planetas →</h3><p>Explora Arrakis, Caladan, Giedi Prime, Kaitain y otros mundos del Imperio.</p></a><a class="explore" id="casas" href="casas.html"><div class="symbol" aria-hidden="true">✦</div><h3>Grandes casas →</h3><p>Atreides, Harkonnen, Corrino y las intrigas del Imperio.</p></a><a class="explore" id="libros" href="libros.html"><div class="symbol" aria-hidden="true">▤</div><h3>Libros →</h3><p>Las seis novelas de Frank Herbert en orden de publicación y qué esperar de cada una.</p></a><a class="explore" id="peliculas" href="adaptaciones.html"><div class="symbol" aria-hidden="true">◈</div><h3>Películas y series →</h3><p>Dos rutas de visionado y una guía para distinguir las versiones.</p></a><a class="explore" id="cronologia" href="cronologia.html"><div class="symbol" aria-hidden="true">⌖</div><h3>Cronología →</h3><p>Cinco eras de la saga, con los giros de la historia detrás de avisos de spoilers.</p></a></div></div></section>
-<section class="content interactive" id="interactivo"><div class="container quiz"><div class="eyebrow">Contenido interactivo</div><h2>El desafío de Arrakis</h2><p>¿Cuánto sabes del universo de Dune? Responde a tres preguntas.</p><div id="quiz-area"><button class="btn primary" id="start">Comenzar cuestionario →</button></div></div></section></main><footer class="footer"><div class="container"><strong>CRÓNICAS DE ARRAKIS</strong><p>Proyecto independiente de aficionados. No afiliado a los titulares de los derechos de Dune. Arte original de demostración.</p></div></footer>
-<script src="assets/inicio.js" defer></script>
-<script src="assets/atlas-portada.js" defer></script></body></html>
+  </footer>
+</body>
+</html>

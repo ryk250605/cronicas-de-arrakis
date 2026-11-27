@@ -14,5 +14,8 @@ para Crónicas de Arrakis. Shai-Hulud y el archivo imperial también son ilustra
 interpretativas generadas para el portal.
 Los demás recursos conservan el arte del portal y el estandarte fremen tiene una versión WebP.
 
+El eclipse, su composición vertical y el paso de basalto en assets/experiencia/
+son nuevas ilustraciones interpretativas generadas para el archivo.
+
 Tipografías
 Cormorant Garamond e Inter se sirven localmente. Sus licencias OFL están en assets/.
