@@ -21,6 +21,7 @@ selector.addEventListener("click", event => {
   for (const option of selector.querySelectorAll("button")) {
     option.setAttribute("aria-pressed", String(option === button));
   }
+  image.parentElement.dataset.world = world;
   image.src = `planeta_${world}_limpio.webp`;
   title.textContent = name;
   description.textContent = worlds[world];

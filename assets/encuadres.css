@@ -1,0 +1,73 @@
+/* These four panoramas include stray rows from the original composite. */
+.atlas-stage[data-world="giedi-prime"] img,
+.atlas-stage[data-world="kaitain"] img,
+.planet-art[data-world="giedi-prime"] .planet-landscape,
+.planet-art[data-world="kaitain"] .planet-landscape,
+.planet-art[data-world="ix"] .planet-landscape,
+.planet-art[data-world="salusa-secundus"] .planet-landscape,
+.hero[data-world="giedi-prime"]::before,
+.hero[data-world="kaitain"]::before,
+.hero[data-world="ix"]::before,
+.hero[data-world="salusa-secundus"]::before,
+.archive-page:is(.planetas,.casa,.casas) .hero::before,
+.reading-time .reading-hero::before {
+  transform: scale(1.15);
+}
+
+.atlas-stage[data-world="kaitain"] img { object-position: 62% center; }
+.atlas-stage[data-world="giedi-prime"] img { object-position: 66% center; }
+.atlas-stage[data-world="caladan"] img { object-position: 64% center; }
+.planet-art[data-world="kaitain"] .planet-landscape { background-position: 62% center; }
+.planet-art[data-world="giedi-prime"] .planet-landscape { background-position: 63% center; }
+
+.planet-art .planet-landscape {
+  position: absolute;
+  inset: 0;
+  background: var(--scene) center / cover no-repeat;
+}
+.archive-page .hero,
+.reading-time .reading-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.archive-page .hero {
+  background: linear-gradient(90deg, #16120ff5 10%, #16120fa6 48%, #16120f44 100%),
+              linear-gradient(0deg, #100e0c, transparent 60%);
+}
+.reading-time .reading-hero {
+  background: linear-gradient(90deg, #13110fed, #13110f6e 75%),
+              linear-gradient(0deg,#13110f,transparent 75%);
+}
+.archive-page .hero::before,
+.reading-time .reading-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--scene, var(--cover)) center 48% / cover no-repeat;
+}
+.archive-page .hero::after,
+.reading-time .reading-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: inherit;
+}
+.home .scene-houses::before { transform: scale(1.15); }
+.home .scene-houses:hover::before,
+.home .scene-houses:focus-visible::before { transform: scale(1.2); }
+@media (prefers-reduced-motion: reduce) {
+  .home .scene-houses:hover::before,
+  .home .scene-houses:focus-visible::before { transform: scale(1.15); }
+}
+.portrait img[data-framing="left"] {
+  transform: scale(1.16);
+  transform-origin: 0 12%;
+}
+.character-portrait img[data-framing="left"] {
+  transform: scale(1.16) !important;
+  transform-origin: 0 0;
+}
+.character-portrait .emblem:has(img[data-framing="left"]) { overflow: hidden !important; }
