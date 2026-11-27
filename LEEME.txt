@@ -1,8 +1,17 @@
 CRÓNICAS DE ARRAKIS
 
-Sube index.html y la carpeta assets completa a la raíz de tu repositorio GitHub.
-No subas solo index.html: las imágenes están en assets/.
-En GitHub Pages usa main / (root).
-Comprueba https://TU-USUARIO.github.io/cronicas-de-arrakis/
+Publicación en GitHub Pages
+Sirve el contenido completo del repositorio desde la raíz de la rama de publicación.
+El portal usa HTML, CSS y JavaScript estáticos y rutas relativas. No requiere compilación.
+En local, puedes abrir index.html o servir la carpeta con python -m http.server.
 
-Imágenes derivadas de las maquetas generadas para este proyecto.
+Cuando incorpores personajes, planetas o casas, añade su enlace a la sección de buscar.html.
+Mantén los enlaces existentes a fichas y secciones al actualizar el catálogo.
+
+Arte de portada
+El paisaje de assets/arrakis-al-amanecer.webp y su encuadre móvil se generaron con ImageGen
+para Crónicas de Arrakis. Ilustran una escena interpretativa del universo de Dune.
+Los demás recursos conservan el arte del portal y el estandarte fremen tiene una versión WebP.
+
+Tipografías
+Cormorant Garamond e Inter se sirven localmente. Sus licencias OFL están en assets/.
